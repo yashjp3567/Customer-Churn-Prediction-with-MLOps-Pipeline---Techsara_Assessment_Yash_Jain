@@ -1,0 +1,2 @@
+Baseline F1-score: 0.6369294605809128
+New Model F1-score: 0.562111801242236
